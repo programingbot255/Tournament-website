@@ -1,0 +1,6 @@
+{
+  "name": "Login and Payment PHP Backend",
+  "description": "MySQL schema and secure PHP scripts for login authentication and a premium payment processing flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
